@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <main class="container">
+
+        <section id="welcome">
+            <h1>🎁 A Special Surprise!</h1>
+
+            <p>Someone has a beautiful surprise for you...</p>
+
+            <button onclick="startBirthday()">
+                Open Your Surprise ❤️
+            </button>
+        </section>
+
+        <section id="birthday" class="hidden">
+
+            <h1 class="birthday-title">
+                🎉 Happy Birthday! 🎉
+            </h1>
+
+            <div class="cake">🎂</div>
+
+            <h2 id="personName">
+                Dear Friend!
+            </h2>
+
+            <p class="message">
+                May your life be filled with happiness,
+                love, success and endless beautiful memories.
+            </p>
+
+            <h2 class="love">
+                Wishing You Many More Happy Returns! ❤️
+            </h2>
+
+            <div id="balloons"></div>
+
+            <button onclick="showFinalMessage()">
+                One More Surprise 💝
+            </button>
+
+            <p id="finalMessage"></p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
